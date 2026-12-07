@@ -1,102 +1,100 @@
 ---
 name: interakt
 website: https://www.interakt.shop
-last_updated: 2026-11-02
+last_updated: 2026-12-07
 source_hashes:
-  homepage: 2395d634c22e
-  pricing: 954c6770b06e
+  homepage: 5c671faedd10
+  pricing: 8e1bff2e1235
   product: e3b0c44298fc
-  about: 70bc96a98666
-  customers: a1d2f020de05
-  documentation: 2d2ab6eeadf3
+  about: 778a60f4ed4e
+  customers: c22208eb71f4
+  documentation: ad5d2ec8a249
 
 ---
 
 <!-- ANCHOR:tldr -->
 ## TL;DR vs Wati
-Interakt is a comprehensive WhatsApp Business Solution Provider (BSP) that distinguishes itself by offering broader channel support (Instagram, RCS) and a more integrated suite of features including Sales CRM and advanced AI agents. While it provides 'unlimited agents' on most paid plans, its base pricing is competitive with Wati, but specific AI agent features come at an additional cost, similar to Wati's Astra.
+Interakt (owned by Reliance Jio's Haptik) is a formidable direct competitor to Wati in high-growth SMB and D2C markets, leveraging native Shopify commerce features, Instagram automation, and RCS support. While Interakt offers unlimited agent seats and lower entry pricing tiers, Wati maintains distinct advantages with strict data compliance like SOC 2, robust global reach, and structured BYOA frameworks.
 <!-- /ANCHOR:tldr -->
 
 <!-- ANCHOR:wins -->
 ## Where We Win
-- Wati offers easier WhatsApp API onboarding, consistently highlighted as a key strength, whereas Interakt's onboarding details are not explicitly detailed in the provided content.
-- Wati is an official Meta + Google partner, a crucial validation that Interakt does not explicitly state across its marketing materials, although it leverages Meta's Cloud API.
-- Wati's BYOA (Bring Your Own Account) framework offers flexibility that Interakt's documentation, particularly the 'Client will need to maintain access and be solely responsible for the registered SIM card' clause in Terms of Use, does not clearly match, implying potential reliance on their own infrastructure for numbers.
-- Wati is SOC 2 compliant, a significant security certification not mentioned by Interakt in the provided content, which can be critical for larger businesses.
-- Wati offers transparent WhatsApp Business Calling as a core feature. Interakt lists 'WhatsApp Voice Calling New' and 'MyCallGenie Your AI Call Receptionist' as products, but it is less clear how deeply integrated and mature it is compared to Wati's established offering.
-- Wati has strong regional presence and focus in India, Brazil, SEA, MENA, LATAM, indicating localized support and understanding, while Interakt lists offices in India and mentions localized pricing for Indonesia, Brazil, UAE, Philippines, Africa, implying a similar but perhaps less explicitly stated global reach.
-- Wati's mobile app, despite being 'sluggish on Android,' exists. Interakt's content mentions iOS and Android apps for download, suggesting similar mobile access but no performance details were available.
-- Wati explicitly states their Meta markup at ~20%, allowing for clear cost calculation. While Interakt's Enterprise plan states 'No Templates Markups', markup details for Growth and Advanced plans are not provided, suggesting they might apply one.
-- Wati's platform provides a direct native AI agent. Interakt's AI agents are an add-on, priced at $74.99/mo for Growth & Advanced plans, which is comparable to Wati's Astra at ~$100/mo, but Wati's is clearer about being an upsell.
+- Wati provides enterprise-grade compliance with SOC 2 certification, whereas Interakt focuses primarily on regional Indian/D2C compliance frameworks.
+- Wati features a hard-tested Global Business API onboarding framework tailored for multinational scale across LATAM, SEA, and MEA.
+- Wati supports native WhatsApp Business Calling capabilities directly inside the team inbox for voice-assisted sales.
+- Wati's official Meta and Google partnership ensures prioritized ecosystem alignment and stable direct API routing.
+- Wati's user permissioning models are clear-cut without segmented 'Sales CRM Role' restrictions found on Interakt's lower tiers.
+- Wati avoids complex add-on fee structures for basic core messaging channels and template workflows.
+- Wati maintains an established multi-region physical and cloud infrastructure footprint optimized for global latency reduction.
+- Wati's onboarding support is deeply integrated for custom CRM webhooks without requiring high-end plan gates.
 <!-- /ANCHOR:wins -->
 
 <!-- ANCHOR:losses -->
 ## Where We Lose
-- Interakt offers native Instagram automation and shared inbox for DMs & comments across all paid plans, a channel Wati does not support.
-- Interakt's Enterprise plan explicitly offers RCS channel support, higher rate limits, and better campaign speeds, which are not clearly articulated benefits in Wati's tiered offerings.
-- Interakt's paid plans (Growth, Advanced, Enterprise) include 'Unlimited agents (All Roles)' in the shared inbox, providing better scalability for growing teams compared to Wati's per-user pricing model after the initial included users.
-- Interakt integrates a 'Sales CRM' and offers 'Sales CRM Roles' with exclusive visibility to assigned contacts and CRM features, providing a more sales-centric workflow which Wati lacks native support for.
-- Interakt offers conversion tracking via custom events for campaigns and the ability to pass conversion data to Meta for CTWA ads, features Wati lacks, especially revenue attribution and A/B testing.
-- Interakt provides advanced chatbot flows with branching, API calls, and conditions on its Advanced plan, going beyond simple FAQ and linear flows available on Growth.
-- Interakt's Enterprise plan explicitly states 'No Templates Markups,' a significant cost advantage over Wati's ~20% Meta markup for high-volume users.
-- Interakt's 'Post-reply-flows for Campaigns' are more extensive on higher tiers (Advanced, Enterprise), including sending products/catalog, limited-time offers, carousel, WhatsApp Forms, and WhatsApp Pay, offering richer engagement options.
-- Interakt allows Outbound Calling from the Inbox on Growth and Advanced plans, a specific feature that Wati also offers, but Interakt explicitly lists it as a tier differentiator.
-- Interakt's chat auto-assignment includes 'Round Robin & Load Equalizing Assignment' and 'Within Chatbot Assignment based on Custom Fields' on higher plans, offering more sophisticated routing than Wati's general team inbox.
+- Interakt (backed by Jio Haptik) offers unlimited user agents across Growth and Advanced plans, whereas Wati enforces strict caps (3 users on Growth, 5 on Pro/Business).
+- Interakt includes native Instagram automation (unlimited DMs/comments, price-please flows, and giveaways) on base plans.
+- Interakt natively supports Rich Communication Services (RCS) campaigns and RCS fallback mechanisms.
+- Interakt features advanced native Shopify integrations for automated COD-to-prepaid conversions and abandoned cart workflows.
+- Interakt provides built-in WhatsApp Forms creation and native WhatsApp Pay integrations directly within template flows.
+- Interakt's Advanced plan includes 'No Templates Markups', eliminating message template surcharges on specific tiers.
+- Interakt includes built-in 'MyCallGenie' AI call receptionist functionalities for voice-based lead capture.
+- Interakt offers specialized Sales CRM role permissions with exclusive contact visibility for sales reps.
 <!-- /ANCHOR:losses -->
 
 <!-- ANCHOR:feature_notes -->
 ## Feature Notes (from their docs)
-- Interakt's documentation (Privacy Policy) confirms that WhatsApp data resides on Meta's Cloud API in North America and the European Union, and data localization is explicitly not offered for WhatsApp infrastructure.
-- The 'Starter' plan is Instagram-only, not applicable for WhatsApp Business API access.
-- Interakt's Growth and Advanced plans offer 'Unlimited agents (All Roles)' for the shared inbox, but Sales CRM Roles are separate and noted as having exclusive visibility.
-- WhatsApp AI Agents are an add-on priced at $74.99/month for Growth and Advanced plans.
-- Advanced chatbot flows (branching, API calls, conditions) are available from the Advanced plan onwards, while Growth is limited to FAQ and linear flows.
-- Custom fields, tags, and events have limits per plan (e.g., Growth: 25 custom fields, 30 tags, 5 custom events; Advanced: 30 fields, 45 tags, 7 events; Enterprise: Unlimited).
-- Prepaid Credits are required for conversation messages and are non-transferable and non-refundable, as per their Terms of Use.
-- Interakt charges a 2% convenience fee on both subscription fees and prepaid credits (Terms of Use).
-- Clients are required to 'maintain access and be solely responsible for the registered SIM card and will need to present the same in cases of emergencies in no longer than 30 minutes' (Terms of Use).
-- The /docs URL returned a 404, indicating publicly accessible detailed technical documentation or API specifications are not readily available through that link.
+- Interakt's terms mandate that all Cloud API infrastructure data resides on Meta's data centers in North America and the European Union, with no data localization offered for WhatsApp messaging infrastructure.
+- Interakt enforces a strict Lapse Period of 365 calendar days for inactive accounts, after which all unutilized prepaid credits automatically and irrevocably expire.
+- Interakt charges a non-refundable convenience fee equivalent to two percent (2%) of applicable subscription fees and prepaid credit reloads.
+- Interakt utilizes a prepaid credit system where accounts with a negative balance or insufficient funds face immediate suspension until an 'Outstanding Deficit' is cleared.
+- Interakt's Growth plan restricts Sales CRM roles, limiting full CRM feature access and requiring upgrades for advanced role permissioning.
+- Interakt's custom field and tag limits scale per tier: Growth includes 15 custom fields and tags, Advanced includes 25/30, and Enterprise offers unlimited customization.
 <!-- /ANCHOR:feature_notes -->
 
 <!-- ANCHOR:objections -->
 ## Objection Handling
 
-### Interakt's plans are more affordable for unlimited agents, making Wati's per-user pricing a disadvantage as our team grows.
-**Response:** While Interakt offers unlimited agents on most plans, Wati's pricing for our Growth plan is actually slightly lower for the initial 3 users, and our Pro plan starts with 5 users. More importantly, Wati prides itself on the easiest onboarding to get those agents productive fast, an often underestimated cost.
+### Interakt gives us unlimited agent seats for $55/mo on the Growth plan, whereas Wati caps us at 3 users and charges extra or forces expensive plan jumps.
+**Response:** While Interakt accommodates high agent counts cheaply on paper, their Growth tier restricts critical Sales CRM roles and caps custom fields at 15. Wati's structured tiers ensure that your core team gets predictable performance, robust SOC 2 security, and reliable global delivery without hidden limitations.
 
-**Proof points:** Interakt Growth: $55/mo for unlimited agents (WhatsApp + Instagram)., Wati Growth: $59/mo for 3 users (WhatsApp only).
+**Proof points:** Interakt Growth plan restricts Sales CRM roles and limits users to 15 custom fields and 15 custom tags., Wati Growth plan is $59/mo (annual billing) with structured user allocations.
 
-### Interakt offers Instagram, RCS, and conversion tracking. Wati seems limited to just WhatsApp and lacks advanced campaign analytics.
-**Response:** Wati specializes in the WhatsApp Business API to ensure a best-in-class experience and deep integration with Meta. While we don't offer native Instagram or RCS, our core strength lies in WhatsApp, where we are an official Meta partner, providing robust features like WhatsApp Business Calling and the ability to integrate with existing CRMs via BYOA to track conversions.
+### Interakt has native Shopify integration built specifically for D2C brands, including automated COD-to-prepaid conversions and cart recovery.
+**Response:** Wati integrates smoothly with Shopify and other major e-commerce tools through our flexible webhook and API frameworks, allowing you to build custom workflows tailored precisely to your store logic. We prioritize rock-solid API uptime and official Google/Meta partnership backing rather than locked-in proprietary e-commerce add-ons.
 
-**Proof points:** Interakt offers Instagram and RCS channels, plus 'Conversion Tracking via Custom Events (Campaigns)' and 'Pass Conversion Data to Meta' for CTWA ads., Wati acknowledges 'no revenue attribution or A/B testing' as a current weakness.
+**Proof points:** Interakt heavily markets Shopify native training for COD-to-prepaid conversions., Wati offers robust API integrations and BYOA frameworks for custom tech stacks.
 
-### Interakt's Enterprise plan explicitly offers 'No Templates Markups', which could save us significant costs compared to Wati's ~20% Meta markup.
-**Response:** The 'No Templates Markups' on Interakt's Enterprise plan is indeed a strong point for very high-volume users. However, Wati is known for its easiest onboarding and deep expertise as an official Meta partner, ensuring you get the most out of your WhatsApp API investment. For many businesses, the operational efficiency and ease of use Wati provides can offset these markup costs, especially outside the Enterprise tier where Interakt's markup policy isn't clearly stated.
+### Interakt includes Instagram DMs, comments automation, and RCS messaging all in one tool alongside WhatsApp.
+**Response:** If your primary engine is WhatsApp scale and business reliability, Wati delivers an optimized, dedicated WhatsApp team inbox with superior onboarding and global routing. Spreading across multiple nascent channels like RCS can dilute your messaging compliance and inbox performance.
 
-**Proof points:** Interakt Enterprise: 'No Templates Markups'., Wati: '~20% Meta markup (highest)'.
+**Proof points:** Interakt Advanced ($69/mo) includes RCS channel access and Instagram inbox tools., Wati focuses deeply on WhatsApp Business Solution Provider excellence and WhatsApp Calling.
 
-### Interakt has an integrated Sales CRM. How does Wati help with sales workflows?
-**Response:** Wati offers a robust shared team inbox and automation capabilities that seamlessly support sales teams, allowing them to manage customer conversations effectively. While we don't brand it as a 'Sales CRM,' our platform integrates well with popular CRM solutions through our BYOA framework and open API, enabling you to connect your existing sales tools and streamline your processes without being locked into a single ecosystem.
+### Interakt offers 'No Templates Markups' on their Enterprise tier and zero conversation markups on certain features.
+**Response:** Meta dictates the underlying conversation and template pricing across all BSPs. While platforms play with markup structures, Wati's pricing transparency and enterprise reliability ensure you never experience hidden downtime or data residency restrictions outside compliant frameworks.
 
-**Proof points:** Interakt provides 'Sales CRM' with specialized roles., Wati offers 'BYOA framework' for integrations.
+**Proof points:** Interakt documentation notes Cloud API data resides strictly in North America/EU with no local data residency., Wati provides clear pricing tiers: Growth $59, Pro $119, Business $279.
 
-### Interakt's chatbots support branching, API calls, and conditions on higher plans. Does Wati offer similar advanced chatbot capabilities?
-**Response:** Wati provides a powerful no-code chatbot builder that supports complex conversational flows, including branching logic and integrations via webhooks to external systems for API calls and conditions. Our native AI agent, Astra, further enhances these capabilities with advanced conversational AI, allowing for sophisticated and personalized customer interactions right out of the box.
+### Interakt's terms allow unused prepaid credits to sit, but what happens if our account goes inactive or negative?
+**Response:** Interakt enforces a strict 365-day lapse period where unused prepaid credits permanently expire, and negative balances trigger immediate outstanding deficit charges. Wati provides transparent billing terms without punitive credit expiration traps for seasonal businesses.
 
-**Proof points:** Interakt Advanced plan offers 'advanced chatbot flows with branching, API calls & Conditions'., Wati's AI agent upsells to Astra at ~$100/mo for advanced AI.
+**Proof points:** Interakt terms state unutilized prepaid credits lapse automatically after 365 days of inactivity., Interakt terms authorize automatic credit card charging for any 'Outstanding Deficit'.
+
+### Interakt provides a 2% convenience fee on subscriptions, but they give us unlimited agents and AI call receptionist tools like MyCallGenie.
+**Response:** Those bundled AI tools and unlimited seats often come with feature gating, such as restricted CRM roles on lower tiers and rigid data residency rules. Wati gives you dependable, enterprise-grade team collaboration tools backed by SOC 2 compliance.
+
+**Proof points:** Interakt charges a non-refundable 2% convenience fee on subscription fees and prepaid reloads., Wati Pro plan is $119/mo with 5 user seats included.
 
 <!-- /ANCHOR:objections -->
 
 <!-- ANCHOR:pricing -->
 ## Pricing Battle
-Interakt's pricing model, featuring 'unlimited agents' on paid plans, becomes more cost-effective for larger teams than Wati's per-user model. However, Wati maintains a slightly lower entry price for basic WhatsApp access.
+Interakt undercuts Wati on base sticker prices for unlimited agents ($55-$69/mo), but recoups costs via a 2% checkout convenience fee, strict prepaid credit lapse rules, and feature gating on CRM roles. Wati's transparent tiering ($59 to $279/mo) provides predictable enterprise value for growing support and sales teams.
 
 | Segment | Wati Cost | interakt Cost | Winner | Why |
 |---|---|---|---|---|
-| Small SMB (5 agents, basic WhatsApp features) | $119/mo (Pro plan: 5 users included) | $55/mo (Growth plan: unlimited agents) | **competitor** | Interakt's Growth plan is significantly cheaper and includes unlimited agents, whereas Wati's Pro plan is more than double the price for 5 users. |
-| Mid-market (10 agents, marketing/support hub, advanced chatbots) | $279/mo (Business plan: 5 users + 5 extra users @ $69/user = $279 + $345 = $624/mo) | $69/mo (Advanced plan: unlimited agents) + optional $74.99/mo for AI Agents = $143.99/mo | **competitor** | Interakt's Advanced plan with unlimited agents and advanced chatbot features (plus AI add-on) is substantially cheaper than Wati's Business plan for 10 users. |
-| Scale (20+ agents, enterprise features, advanced integrations, RCS) | Custom (likely much higher than Business plan, e.g., 20 users would be $279 + 15*$69 = $1314/mo) | On request (Enterprise plan: unlimited agents, no template markups, RCS, higher rate limits) | **competitor** | Interakt's Enterprise plan, with unlimited agents, no template markups, and RCS support, presents a strong value proposition that Wati's custom Enterprise pricing would need to significantly beat on platform costs and Meta message markups to compete. |
+| Small SMB (3 users, basic automation) | $59/mo | $55/mo | **competitor** | Interakt offers the Growth plan at $55/mo with unlimited agents, though CRM roles are restricted. |
+| Mid-Market (5 users, advanced workflows) | $119/mo | $69/mo | **competitor** | Interakt's Advanced plan at $69/mo supports unlimited agents with branching chatbot flows. |
+| Scale / Enterprise (Custom users & high volume) | $279/mo | On request | **wati** | Wati provides transparent Business ($279/mo) and Enterprise tiers backed by SOC 2 compliance and global BSP infrastructure. |
 
 <!-- /ANCHOR:pricing -->
 
@@ -127,6 +125,7 @@ Interakt's pricing model, featuring 'unlimited agents' on paid plans, becomes mo
 - 2026-10-19: Refreshed — changed: homepage, pricing, about, customers, documentation
 - 2026-10-26: Refreshed — changed: homepage, pricing, about, customers, documentation
 - 2026-11-02: Refreshed — changed: pricing, about, customers, documentation
+- 2026-12-07: Refreshed — changed: homepage, pricing, about, customers, documentation
 <!-- /ANCHOR:changelog -->
 
 <!-- ============================================================ -->
@@ -136,13 +135,13 @@ Interakt's pricing model, featuring 'unlimited agents' on paid plans, becomes mo
 
 <!-- ANCHOR:source_pricing -->
 ## Source: Pricing Page
-Title: WhatsApp API Pricing | Interakt
+Title: Pricing – US
 
 URL Source: https://www.interakt.shop/pricing
 
 Final URL: https://www.interakt.shop/pricing-us/
 
-Published Time: Mon, 02 Nov 2026 11:29:54 GMT
+Published Time: 2024-04-07T17:34:45+05:30
 
 Markdown Content:
 Marketing & Support Hub
@@ -486,7 +485,7 @@ Agent Performance Analytics
 
 ![Image 62](https://www.interakt.shop/wp-content/uploads/2025/03/Vector.png)
 
-![Image 63](https://www.interak
+![Image 63](https://www.interakt.shop/wp-content/uploa
 
 [Content truncated]
 <!-- /ANCHOR:source_pricing -->
@@ -498,24 +497,22 @@ _(no product page found)_
 
 <!-- ANCHOR:source_about -->
 ## Source: About
-Title: About Us | Interakt - WhatsApp for Business | WhatsApp API Pricing | WhatsApp Business Account
+Title: About Us
 
 URL Source: https://www.interakt.shop/about
 
 Final URL: https://www.interakt.shop/about-us/
 
+Published Time: 2023-04-04T15:58:32+05:30
+
 Markdown Content:
 ![Image 10: ...](blob:http://localhost/8ac3b6157802c8b292fdee99ca0eba0a)
 
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 11: New](blob:http://localhost/ac599c6c963c74bed2804c845f554ed0)Introducing Shopify Voice AI Agent.](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[Learn More](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 12: New](blob:http://localhost/ac599c6c963c74bed2804c845f554ed0) Introducing **Shopify Voice AI Agent**Learn More →](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[![Image 13](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+[![Image 11](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
 
 *    Products  Close Products Open Products 
 
-    *   [SOLO ![Image 14](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+    *   [SOLO ![Image 13](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
 
     *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
 
@@ -529,7 +526,7 @@ Markdown Content:
 
 [![Image 15](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
 
-*    Solutions  Close Solutions Open Solutions By Channels ![Image 16](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 18](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 20](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 22](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 23](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 24](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 25](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 26](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 27](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 28](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 29](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 30](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 31](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 32](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 33](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
+*    Solutions  Close Solutions Open Solutions By Channels ![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 21](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 22](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 24](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 26](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 28](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 30](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 32](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 34](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 36](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 38](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 40](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 42](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 44](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 46](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 48](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 50](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
 *   [Integrations](https://www.interakt.shop/integrations/) 
 *   [Pricing](https://www.interakt.shop/pricing/) 
 *   [Partnerships](https://www.interakt.shop/partner-program/) 
@@ -543,7 +540,7 @@ Markdown Content:
 
     *   [FAQs](https://www.interakt.shop/faqs/)
 
-[![Image 34](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+[![Image 52](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
 
 [Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
 
@@ -551,11 +548,11 @@ Markdown Content:
 
 [Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
 
-[![Image 35](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+[![Image 54](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
 
 *    Products  Close Products Open Products 
 
-    *   [SOLO ![Image 36](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+    *   [SOLO ![Image 56](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
 
     *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
 
@@ -567,89 +564,20 @@ Markdown Content:
 
     *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
 
-*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 37](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification 
+*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 58](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) ![Image 60](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  [Instagram Automation](https://www.interakt.shop/instagram-automation/) ![Image 62](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) ![Image 63](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)   By Industry  [![Image 65](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[!
 
 [Content truncated]
 <!-- /ANCHOR:source_about -->
 
 <!-- ANCHOR:source_customers -->
 ## Source: Customers
-Title: Interakt Case Studies: Real Stories of WhatsApp Business Success
+Title: Case Studies Detail
 
 URL Source: https://www.interakt.shop/case-studies
 
-Final URL: https://www.interakt.shop/case-study/
+Final URL: https://www.interakt.shop/case-studies-detail/
 
-Markdown Content:
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 1](https://www.interakt.shop/wp-content/uploads/2025/04/New-Tag-3.png)Introducing Shopify Voice AI Agent.](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[Learn More](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 2: New](blob:http://localhost/ac599c6c963c74bed2804c845f554ed0) Introducing **Shopify Voice AI Agent**Learn More →](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[![Image 3](https://www.interakt.shop/wp-content/uploads/2024/05/Logo.svg)](https://www.interakt.shop/)
-
-*    Products  Close Products Open Products 
-
-    *   [SOLO ![Image 4](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
-
-    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
-
-    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
-
-    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
-
-    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
-
-    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
-
-[![Image 5](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-*    Solutions  Close Solutions Open Solutions By Channels ![Image 6](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 7](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 8](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 9](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 10](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 11](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 12](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 13](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 14](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 15](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 16](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 18](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 20](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 22](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 23](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
-*   [Integrations](https://www.interakt.shop/integrations/) 
-*   [Pricing](https://www.interakt.shop/pricing/) 
-*   [Partnerships](https://www.interakt.shop/partner-program/) 
-*    Resources  Close Resources Open Resources 
-
-    *   [Blogs](https://www.interakt.shop/blog/)
-
-    *   [Case Studies](https://www.interakt.shop/case-study/)
-
-    *   [Resource Center](https://www.interakt.shop/resource-center/)
-
-    *   [FAQs](https://www.interakt.shop/faqs/)
-
-[![Image 24](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Login](https://app.interakt.ai/login?_gl=1*zop15q*_gcl_au*MTg5NzU2MDcyMi4xNzAyODc1NTA3&_ga=2.184796513.97017958.1704554353-699056367.1663883724)
-
-[Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
-
-![Image 25: en](https://www.interakt.shop/wp-content/plugins/gtranslate/flags/svg/en.svg)en
-
-[![Image 26: en](https://www.interakt.shop/case-study/) English](https://www.interakt.shop/case-study/)[![Image 27: id](https://www.interakt.shop/case-study/) Indonesian](https://www.interakt.shop/id/case-study/)[![Image 28: ar](https://www.interakt.shop/case-study/) Arabic](https://www.interakt.shop/ar/case-study/)[![Image 29: pt](https://www.interakt.shop/case-study/) Portuguese](https://www.interakt.shop/pt/case-study/)[![Image 30: hi](https://www.interakt.shop/case-study/) Hindi](https://www.interakt.shop/hi/case-study/)[![Image 31: es](https://www.interakt.shop/case-study/) Spanish](https://www.interakt.shop/es/case-study/)
-
-[![Image 32](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
-
-![Image 33: en](https://www.interakt.shop/wp-content/plugins/gtranslate/flags/svg/en.svg)en
-
-[![Image 34: en](https://www.interakt.shop/case-study/) English](https://www.interakt.shop/case-study/)[![Image 35: id](https://www.interakt.shop/case-study/) Indonesian](https://www.interakt.shop/id/case-study/)[![Image 36: ar](https://www.interakt.shop/case-study/) Arabic](https://www.interakt.shop/ar/case-study/)[![Image 37: pt](https://www.interakt.shop/case-study/) Portuguese](https://www.interakt.shop/pt/case-study/)[![Image 38: hi](https://www.interakt.shop/case-study/) Hindi](https://www.interakt.shop/hi/case-study/)[![Image 39: es](https://www.interakt.shop/case-study/) Spanish](https://www.interakt.shop/es/case-study/)
-
-*    Products  Close Products Open Products 
-
-    *   [SOLO ![Image 40](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.inter
-
-[Content truncated]
-<!-- /ANCHOR:source_customers -->
-
-<!-- ANCHOR:source_documentation -->
-## Source: Documentation
-=== DOCS INDEX: https://www.interakt.shop/docs ===
-Title: Page Not Found | Interakt - WhatsApp for Business | WhatsApp API Pricing | WhatsApp Business Account
-
-URL Source: https://www.interakt.shop/docs
-
-Warning: Target URL returned error 404: Not Found
+Published Time: 2022-06-16T13:38:03+05:30
 
 Markdown Content:
 ## Get Started with Interakt Today
@@ -669,7 +597,6 @@ Markdown Content:
 
 #### Interakt
 
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
 *   [About Us](https://www.interakt.shop/about-us/)
 *   [Contact Us](https://www.interakt.shop/contact-us/)
 *   [Partner with Us](https://www.interakt.shop/partner-program/)
@@ -727,7 +654,6 @@ Join our WhatsApp channel to stay updated
 
 #### Interakt
 
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
 *   [About Us](https://www.interakt.shop/about-us/)
 *   [Contact Us](https://www.interakt.shop/contact-us/)
 *   [Partner with Us](https://www.interakt.shop/partner-program/)
@@ -777,7 +703,159 @@ Join our WhatsApp channel to stay updated
 
 #### Interakt
 
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/what
+
+[Content truncated]
+<!-- /ANCHOR:source_customers -->
+
+<!-- ANCHOR:source_documentation -->
+## Source: Documentation
+=== DOCS INDEX: https://www.interakt.shop/docs ===
+Title: Page Not Found | Interakt - WhatsApp for Business | WhatsApp API Pricing | WhatsApp Business Account
+
+URL Source: https://www.interakt.shop/docs
+
+Warning: Target URL returned error 404: Not Found
+
+Markdown Content:
+## Get Started with Interakt Today
+
+*   Engage & Re-engage Prospects
+*   Drive Sales
+*   Deliver higher CSAT
+*   Support at Scale
+
+[Try Interakt for Free](https://www.interakt.shop/whatsapp-business-api-live-demo)
+
+![Image 1](https://www.interakt.shop/wp-content/uploads/2023/04/Group-3794.png)
+
+![Image 2](https://www.interakt.shop/wp-content/uploads/2023/04/G2-Badges-2.png)
+
+![Image 3](https://www.interakt.shop/wp-content/uploads/2023/04/Group.png)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+[![Image 4](https://www.interakt.shop/wp-content/uploads/2023/04/ios.png)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 5](https://www.interakt.shop/wp-content/uploads/2023/04/play.png)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 6](https://www.interakt.shop/wp-content/uploads/2023/04/play-1.png)
+
+[![Image 7](https://www.interakt.shop/wp-content/uploads/2023/04/Group-3795.png)](https://apps.shopify.com/interakt-marketing)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 8](https://www.interakt.shop/wp-content/uploads/2023/04/Group-3794.png)
+
+Join our WhatsApp channel to stay updated
+
+![Image 9](https://www.interakt.shop/wp-content/uploads/2023/04/G2-Badges-2025.png)
+
+![Image 10](https://www.interakt.shop/wp-content/uploads/2023/04/Group.png)
+
+[![Image 11](https://www.interakt.shop/wp-content/uploads/2023/04/ios.png)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 12](https://www.interakt.shop/wp-content/uploads/2023/04/play.png)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 13](https://www.interakt.shop/wp-content/uploads/2023/04/play-1.png)
+
+[![Image 14](https://www.interakt.shop/wp-content/uploads/2023/04/Group-3795.png)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 15](https://www.interakt.shop/wp-content/uploads/2023/04/Group-3794.png)
+
+Join our WhatsApp channel to stay updated
+
+![Image 16](https://www.interakt.shop/wp-content/uploads/2023/04/G2-Badges-2025.png)
+
+![Image 17](https://www.interakt.shop/wp-content/uploads/2023/04/Group.png)
+
+[![Image 18](https://www.interakt.shop/wp-content/uploads/2023/04/ios.png)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 19](https://www.interakt.shop/wp-content/uploads/2023/04/play.png)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 20](https://www.interakt.shop/wp-content/uploads/2023/04/play-1.png)
+
+[![Image 21](https://www.interakt.shop/wp-content/uploads/2023/04/Group-3795.png)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
 *   [About Us](https://www.interakt.shop/about-us/)
 *   [Contact Us](https://www.interakt.shop/contact-us/)
 *   [Partner with Us](https://www.interakt.shop/partner-program/)
@@ -809,22 +887,1111 @@ Published Time: Sun, 07 Jan 2024 15:14:46 GMT
 Markdown Content:
 A 201x62 small image, likely a logo, icon or avatar
 
-=== https://www.interakt.shop/wp-content/uploads/2023/04/G2-Badges-2.png ===
-Title: G2-Badges-2.png
+=== https://www.interakt.shop/whatsapp-business-api-live-demo ===
+Title: Whatsapp Business API Live Demo
 
-URL Source: https://www.interakt.shop/wp-content/uploads/2023/04/G2-Badges-2.png
+URL Source: https://www.interakt.shop/whatsapp-business-api-live-demo
 
-Published Time: Tue, 24 Jun 2025 09:08:49 GMT
+Final URL: https://www.interakt.shop/whatsapp-business-api-live-demo/
+
+Published Time: 2023-04-06T11:52:48+05:30
 
 Markdown Content:
-Four bars showing how the award is distributed
+![Image 1: ...](blob:http://localhost/8ac3b6157802c8b292fdee99ca0eba0a)
+
+[![Image 2](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+
+*    Products  Close Products Open Products 
+
+    *   [SOLO ![Image 4](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+
+    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
+
+    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
+
+    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
+
+    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
+
+    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
+
+[![Image 6](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+*    Solutions  Close Solutions Open Solutions By Channels ![Image 8](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 10](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 12](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 13](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 15](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 23](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 25](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 27](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 29](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 31](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 33](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 35](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 37](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 39](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 41](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
+*   [Integrations](https://www.interakt.shop/integrations/) 
+*   [Pricing](https://www.interakt.shop/pricing/) 
+*   [Partnerships](https://www.interakt.shop/partner-program/) 
+*    Resources  Close Resources Open Resources 
+
+    *   [Blogs](https://www.interakt.shop/blog/)
+
+    *   [Case Studies](https://www.interakt.shop/case-study/)
+
+    *   [Resource Center](https://www.interakt.shop/resource-center/)
+
+    *   [FAQs](https://www.interakt.shop/faqs/)
+
+[![Image 43](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+[Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+[Login](https://app.interakt.ai/login?_gl=1*zop15q*_gcl_au*MTg5NzU2MDcyMi4xNzAyODc1NTA3&_ga=2.184796513.97017958.1704554353-699056367.1663883724)
+
+[Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
+
+[![Image 45](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+
+*    Products  Close Products Open Products 
+
+    *   [SOLO ![Image 47](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+
+    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
+
+    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
+
+    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
+
+    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
+
+    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
+
+*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 49](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) ![Image 51](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  [Instagram Automation](https://www.interakt.shop/instagram-automation/) ![Image 53](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) ![Image 54](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)   By Industry  [![Image 56](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 58](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 60](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 62](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 64](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 66](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 68](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 70](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 72](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 74](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 76](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 78](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 80](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/)          
+*   [Integrations](https://www.interakt.shop/integrations/) 
+*   [Pricing](https://www.interakt.shop/pricing/) 
+*   [Partnerships](https://www.interakt.shop/partner-program/) 
+*    Resources  Close Resources Open Resources 
+
+    *   [Blogs](https://www.interakt.shop/blog/)
+
+    *   [Case Studies](https://www.interakt.shop/case-study/)
+
+    *   [Resource Center](https://www.interakt.shop/resource-center/)
+
+    *   [FAQs](https://www.interakt.shop/faqs/)
+
+*   [Login](https://app.interakt.ai/login?_gl=1*1g8ggv2*_gcl_au*ODk0MDY0MTk5LjE3MzY3NDYxNTYuMTQ5NzkwNDQzLjE3NDEwODUwNDEuMTc0MTA4NTA2NQ..*_ga*MTg2NTkwODYyNC4xNzM2NzQ2MTU2*_ga_4FBL7Q80RL*MTc0NDA0MTE2My4xODUuMS4xNzQ0MDQ3NTEwLjYwLjAuMA..&_ga=2.8954544.406833857.1743394959-1865908624.1736746156) 
+*   [Start Free Trial](https://www.interakt.shop/marketing-automation/signup/) 
+
+# Join Expert-Led Demos for WhatsApp
+
+![Image 82](blob:http://localhost/e15f0ebc8f4096e86333eb4e82bc116d)
+
+# Instagram & Sales CRM!
+
+# Join Expert-Led Demos
+
+![Image 84](blob:http://localhost/e15f0ebc8f4096e86333eb4e82bc116d)
+
+# for WhatsApp, Instagram & Sales CRM!
+
+Explore automation solutions with live demos.  
+ Get personalized answers and tips for your business.
+
+Explore automation solutions with live demos. Get personalized answers and tips for your business.
+
+![Image 86](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
+
+![Image 87](blob:http://localhost/f71748ddbe02f28bed45b4a2500985a5)
+
+![Image 89](blob:http://localhost/825a6c7e9c13eae0fbb142765d0699a8)
+
+ See Interakt in action with a personalized walkthrough! 
+
+Discover how Interakt can seamlessly help you automate sales, nurture leads & close deals – all on WhatsApp.
+
+[WhatsApp Business API Demo](https://us06web.zoom.us/webinar/register/WN_S3ezRE2BT-mSgFRUlsKbEQ#/registration)
+
+[WhatsApp AI Agents Live Demo](https://us06web.zoom.us/webinar/register/1017628487188/WN_R0ZUqs5dTQuFo8vUPCt_Qw#/registration)
+
+[Sales CRM LIVE Demo](https://us06web.zoom.us/webinar/register/WN___0_Mq7SRJC-LkvpeUf8LA#/registration)
+
+# Already using Interakt?
+
+![Image 91](blob:http://localhost/e15f0ebc8f4096e86333eb4e82bc116d)
+
+## Explore Our Weekly Live Training Sessions
+
+![Image 93](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
+
+![Image 94](blob:http://localhost/3c26f7b3260bfcc3fc8cb7b818e9756d)
+
+![Image 96](blob:http://localhost/e9ef2bbfd1ddaf405ccd825eba87b8e3)
+
+## Shopify Training
+
+ Learn to manage your Shopify catalog, run campaigns, and set up COD to prepaid conversions with ease. 
+
+[Book a Slot](https://us06web.zoom.us/webinar/register/1617563656661/WN_9OO7JvM2RTOoFAMV2l1_sA)
+
+![Image 98](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
+
+![Image 99](blob:http://localhost/a3eed4b98ad1eeb68b500a238940ac45)
+
+![Image 101](blob:http://localhost/bb5fcb010bd5fee5ddf4335204796707)
+
+## SOLO Workshop
+
+ Join us every Wednesday for a practical session on SOLO, Interakt’s AI team built to help businesses manage marketing, sales, and customer conversations. 
+
+[Book a Slot](https://us06web.zoom.us/webinar/register/2017869562910/WN_H6Z031UORh-xKg5kISsRyg)
+
+![Image 103](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
+
+![Image 104](blob:http://localhost/a3eed4b98ad1eeb68b500a238940ac45)
+
+![Image 106](blob:http://localhost/cb038723cb2c4e27a5617ce72d569a6c)
+
+## Instagram Automation Training
+
+ Discover how to engage your audience and streamline communication on Instagram using our tools. 
+
+[Book a Slot](https://us06web.zoom.us/webinar/register/6017563650679/WN_iM7fnMNHQtCG8jTW4msgEg)
+
+![Image 108](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
+
+![Image 109](blob:http://localhost/84c823466415f07820477de72b989e2d)
+
+![Image 111](blob:http://localhost/96e726c2aa1e990b047e713c7820a7c3)
+
+## Interakt Integrations
+
+ Integrate Interakt with your business tech-stack and grow your business without juggling multiple tools and plartforms. 
+
+[Book a Slot](https://us06web.zoom.us/webinar/register/2317798833350/WN_JvYAAhAnSrGcu8s-1TcfRA)
+
+# Experience Interakt on WhatsApp
+
+ Scan the code to experience an Interaktive demo from a customer’s point of view. 
+
+![Image 113](blob:http://localhost/d428d3e54105ef59014ebba81badb340)
+
+[WhatsApp Demo](https://api.whatsapp.com/send?phone=14704287796&text=Hello,%20I%20want%20to%20grow%20my%20business%20using%20WhatsApp)
+
+## Go-To Videos & Product Tutorials
+
+# Learn how to leverage Interakt  and grow your business.
+
+![Image 115](blob:http://localhost/9a2f949160bc72599f52538e4b654312)
+
+ How to signup on Interakt? 
+
+![Image 117](blob:http://localhost/87c6bda26293f8cc0d96b3cb6241e48f)
+
+ How to connect your number to Interakt 
+
+![Image 119](blob:http://localhost/87c6bda26293f8cc0d96b3cb6241e48f)
+
+ How to migrate your number from one BSP to another 
+
+![Image 121](blob:http://localhost/9a2f949160bc72599f52538e4b654312)
+
+ WhatsApp Business API pricing 
+
+## Want to learn more?
+
+ Explore all popular videos here 
+
+[Watch Video](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q/videos)
+
+## Get Started with Interakt Today
+
+*   Engage & Re-engage Prospects
+*   Drive Sales
+*   Deliver higher CSAT
+*   Support at Scale
+
+[Try Interakt for Free](https://www.interakt.shop/whatsapp-business-api-live-demo)
+
+![Image 123](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+![Image 125](blob:http://localhost/41a76e58e964119348145f9c90dc9026)
+
+![Image 127](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+[![Image 129](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 131](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 133](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 135](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 137](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+ Join our WhatsApp channel to stay updated 
+
+![Image 139](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
+
+![Image 141](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+[![Image 143](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 145](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 147](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 149](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+ Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 151](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+ Join our WhatsApp channel to stay updated 
+
+![Image 153](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
+
+![Image 155](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+[![Image 157](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 159](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 161](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 163](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+ Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+=== https://www.interakt.shop/about-us ===
+Title: About Us
+
+URL Source: https://www.interakt.shop/about-us
+
+Final URL: https://www.interakt.shop/about-us/
+
+Published Time: 2023-04-04T15:58:32+05:30
+
+Markdown Content:
+![Image 10: ...](blob:http://localhost/8ac3b6157802c8b292fdee99ca0eba0a)
+
+[![Image 11](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+
+*    Products  Close Products Open Products 
+
+    *   [SOLO ![Image 13](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+
+    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
+
+    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
+
+    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
+
+    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
+
+    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
+
+[![Image 15](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+*    Solutions  Close Solutions Open Solutions By Channels ![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 21](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 22](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 24](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 26](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 28](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 30](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 32](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 34](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 36](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 38](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 40](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 42](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 44](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 46](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 48](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 50](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
+*   [Integrations](https://www.interakt.shop/integrations/) 
+*   [Pricing](https://www.interakt.shop/pricing/) 
+*   [Partnerships](https://www.interakt.shop/partner-program/) 
+*    Resources  Close Resources Open Resources 
+
+    *   [Blogs](https://www.interakt.shop/blog/)
+
+    *   [Case Studies](https://www.interakt.shop/case-study/)
+
+    *   [Resource Center](https://www.interakt.shop/resource-center/)
+
+    *   [FAQs](https://www.interakt.shop/faqs/)
+
+[![Image 52](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+[Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+[Login](https://app.interakt.ai/login?_gl=1*zop15q*_gcl_au*MTg5NzU2MDcyMi4xNzAyODc1NTA3&_ga=2.184796513.97017958.1704554353-699056367.1663883724)
+
+[Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
+
+[![Image 54](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+
+*    Products  Close Products Open Products 
+
+    *   [SOLO ![Image 56](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+
+    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
+
+    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
+
+    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
+
+    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
+
+    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
+
+*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 58](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) ![Image 60](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  [Instagram Automation](https://www.interakt.shop/instagram-automation/) ![Image 62](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) ![Image 63](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)   By Industry  [![Image 65](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 67](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 69](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 71](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 73](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 75](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 77](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 79](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 81](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 83](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 85](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 87](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 89](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/)          
+*   [Integrations](https://www.interakt.shop/integrations/) 
+*   [Pricing](https://www.interakt.shop/pricing/) 
+*   [Partnerships](https://www.interakt.shop/partner-program/) 
+*    Resources  Close Resources Open Resources 
+
+    *   [Blogs](https://www.interakt.shop/blog/)
+
+    *   [Case Studies](https://www.interakt.shop/case-study/)
+
+    *   [Resource Center](https://www.interakt.shop/resource-center/)
+
+    *   [FAQs](https://www.interakt.shop/faqs/)
+
+*   [Login](https://app.interakt.ai/login?_gl=1*1g8ggv2*_gcl_au*ODk0MDY0MTk5LjE3MzY3NDYxNTYuMTQ5NzkwNDQzLjE3NDEwODUwNDEuMTc0MTA4NTA2NQ..*_ga*MTg2NTkwODYyNC4xNzM2NzQ2MTU2*_ga_4FBL7Q80RL*MTc0NDA0MTE2My4xODUuMS4xNzQ0MDQ3NTEwLjYwLjAuMA..&_ga=2.8954544.406833857.1743394959-1865908624.1736746156) 
+*   [Start Free Trial](https://www.interakt.shop/marketing-automation/signup/) 
+
+# From Conversations to Conversions
+
+ Our vision is to make Interakt the de-facto WhatsApp Business platform for SMBs & D2C brands 
+
+![Image 91: WhatsApp business for B2B sales | WhatsApp business order](blob:http://localhost/dc4a313d2db920c0b446c11499d13cb4)
+
+![Image 93](blob:http://localhost/42a4e907aee425f40e0123fc9f17c25f)
+
+## Interakt’s Journey
+
+ 2020 
+
+**Our 1st step to Innovation**
+
+Launched by Reliance Jio – Haptik in the mid 2020s, Interakt was introduced to transform the future growth of D2C brands with its powerful WhatsApp Business solution.
+
+ 2021 
+
+**The long-drive to Success**
+
+Started as one of the most affordable and user-friendly WhatsApp Business solution of all times, Interakt is on the way to become the preferred choice for brands looking to scale their business on WhatsApp.
+
+ 2022 
+
+**Leading the D2C space**
+
+With more than 5000+ leading D2C brands on-board, Interakt now has its own corporate identity & offers more powerful WhatsApp Business with its commerce and automation features. Users are loving us for our contribution in their business-growth on WhatsApp.
+
+ 2023 
+
+**Now Your One-stop Solution**
+
+Today, Interakt is the go-to solution for businesses looking to go the WhatsApp way. Interakt is now the #1 WhatsApp Sales Channel app on the Shopify app store & is also available for mobile Google Play store and App store.
+
+## Ecosystem Map
+
+ Built on the official WhatsApp Business API, Interakt is also a recognized Meta Business Partner building the D2C ecosystem bigger with partners like Shopify, WooCommerce, Razorpay, PayU, Instamojo, Pabbly & more. 
+
+![Image 95: Jio Haptik Technologies Limited with Interakt](blob:http://localhost/ecca4b34cef8abb1eebd827a12b00813)
+
+![Image 97: WhatsApp business for B2B with Jio Haptik](blob:http://localhost/39a26207f7cb9478d3b38c3bad20c517)
+
+### Impact
+
+#### About 600 Million+ WhatsApp Messages Exchanged Via Interakt with 5000+ Businesses trusting Interakt to grow their business
+
+### 89%
+
+Higher Average CSAT Rating
+
+### 133%
+
+Higher Agent Efficiency
+
+### 60%
+
+Increase in Abandoned Cart Recoveries
+
+### 75%
+
+Boost in Customer Engagements
+
+## Awards & Recognition
+
+ Featured as a Leader in E-commerce tools, a High Performer in Customer Communication Management, and Best Support categories in G2 Summer, Fall & Winter reports. Interakt has also been featured as #1 WhatsApp sales channel app on Shopify for India, Malaysia and Singapore. 
+
+ A Product By 
+
+![Image 99](blob:http://localhost/0a393a80001dcd3eabe06026a49eb617)
+
+ Official WhatsApp Business Platform 
+
+![Image 101](blob:http://localhost/0a393a80001dcd3eabe06026a49eb617)
+
+ Official Meta Business Partner 
+
+![Image 103](blob:http://localhost/0a393a80001dcd3eabe06026a49eb617)
+
+Our Rating on G2
+
+__ __ __ __ __ Rated 5 out of 5
+
+![Image 105](blob:http://localhost/248dc3c1df81b4a2f9e4713bebf6285a)
+
+![Image 107](blob:http://localhost/248dc3c1df81b4a2f9e4713bebf6285a)
+
+## Life at Interakt
+
+## Work with us
+
+ Join the team of most productive and talented folks & make the right turn in your career with Interakt. We don’t hire – We grow together. 
+
+[Explore Careers](https://www.linkedin.com/company/heyinterakt/jobs/)
+
+[Sign-up to Interakt](https://www.interakt.shop/signup)
+
+## Get Started with Interakt Today
+
+*   Engage & Re-engage Prospects
+*   Drive Sales
+*   Deliver higher CSAT
+*   Support at Scale
+
+[Try Interakt for Free](https://www.interakt.shop/whatsapp-business-api-live-demo)
+
+![Image 109](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+![Image 111](blob:http://localhost/41a76e58e964119348145f9c90dc9026)
+
+![Image 113](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+[![Image 115](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 117](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 119](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 121](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 123](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+ Join our WhatsApp channel to stay updated 
+
+![Image 125](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
+
+![Image 127](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+[![Image 129](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 131](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 133](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 135](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+ Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 137](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+ Join our WhatsApp channel to stay updated 
+
+![Image 139](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
+
+![Image 141](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+[![Image 143](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 145](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 147](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 149](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+ Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+=== https://www.interakt.shop/contact-us ===
+Title: Contact Us
+
+URL Source: https://www.interakt.shop/contact-us
+
+Final URL: https://www.interakt.shop/contact-us/
+
+Published Time: 2024-10-23T10:24:33+05:30
+
+Markdown Content:
+![Image 1: ...](blob:http://localhost/8ac3b6157802c8b292fdee99ca0eba0a)
+
+[![Image 2](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+
+*    Products  Close Products Open Products 
+
+    *   [SOLO ![Image 4](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+
+    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
+
+    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
+
+    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
+
+    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
+
+    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
+
+[![Image 6](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+*    Solutions  Close Solutions Open Solutions By Channels ![Image 8](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 10](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 12](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 13](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 15](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 23](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 25](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 27](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 29](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 31](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 33](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 35](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 37](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 39](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 41](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
+*   [Integrations](https://www.interakt.shop/integrations/) 
+*   [Pricing](https://www.interakt.shop/pricing/) 
+*   [Partnerships](https://www.interakt.shop/partner-program/) 
+*    Resources  Close Resources Open Resources 
+
+    *   [Blogs](https://www.interakt.shop/blog/)
+
+    *   [Case Studies](https://www.interakt.shop/case-study/)
+
+    *   [Resource Center](https://www.interakt.shop/resource-center/)
+
+    *   [FAQs](https://www.interakt.shop/faqs/)
+
+[![Image 43](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+[Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
+
+[Login](https://app.interakt.ai/login?_gl=1*zop15q*_gcl_au*MTg5NzU2MDcyMi4xNzAyODc1NTA3&_ga=2.184796513.97017958.1704554353-699056367.1663883724)
+
+[Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
+
+[![Image 45](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
+
+*    Products  Close Products Open Products 
+
+    *   [SOLO ![Image 47](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+
+    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
+
+    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
+
+    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
+
+    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
+
+    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
+
+*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 49](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) ![Image 51](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  [Instagram Automation](https://www.interakt.shop/instagram-automation/) ![Image 53](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) ![Image 54](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)   By Industry  [![Image 56](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 58](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 60](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 62](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 64](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 66](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 68](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 70](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 72](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 74](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 76](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 78](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 80](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/)          
+*   [Integrations](https://www.interakt.shop/integrations/) 
+*   [Pricing](https://www.interakt.shop/pricing/) 
+*   [Partnerships](https://www.interakt.shop/partner-program/) 
+*    Resources  Close Resources Open Resources 
+
+    *   [Blogs](https://www.interakt.shop/blog/)
+
+    *   [Case Studies](https://www.interakt.shop/case-study/)
+
+    *   [Resource Center](https://www.interakt.shop/resource-center/)
+
+    *   [FAQs](https://www.interakt.shop/faqs/)
+
+*   [Login](https://app.interakt.ai/login?_gl=1*1g8ggv2*_gcl_au*ODk0MDY0MTk5LjE3MzY3NDYxNTYuMTQ5NzkwNDQzLjE3NDEwODUwNDEuMTc0MTA4NTA2NQ..*_ga*MTg2NTkwODYyNC4xNzM2NzQ2MTU2*_ga_4FBL7Q80RL*MTc0NDA0MTE2My4xODUuMS4xNzQ0MDQ3NTEwLjYwLjAuMA..&_ga=2.8954544.406833857.1743394959-1865908624.1736746156) 
+*   [Start Free Trial](https://www.interakt.shop/marketing-automation/signup/) 
+
+# Get in Touch!
+
+**Facing an issue**
+
+**or need help with something?**
+
+ Raise Ticket
+
+**Want to learn how to grow your business on WhatsApp?**  
+  
+**Email our Sales Team [[email protected]](https://www.interakt.shop/cdn-cgi/l/email-protection#6f1c0e030a1c420a011e1a061d060a1c2f06011b0a1d0e041b410e064f)**
+
+# Our Offices
+
+**India**  
+  
+ Jio Haptik Technologies Limited 8th Floor, Cello Triumph, Goregaon East, Mumbai 400063 
+
+## Get Started with Interakt Today
+
+*   Engage & Re-engage Prospects
+*   Drive Sales
+*   Deliver higher CSAT
+*   Support at Scale
+
+[Try Interakt for Free](https://www.interakt.shop/whatsapp-business-api-live-demo)
+
+![Image 82](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+![Image 84](blob:http://localhost/41a76e58e964119348145f9c90dc9026)
+
+![Image 86](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+[![Image 88](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 90](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 92](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 94](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 96](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+ Join our WhatsApp channel to stay updated 
+
+![Image 98](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
+
+![Image 100](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+[![Image 102](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 104](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 106](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 108](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+#### Why Interakt
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
+*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
+*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
+*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
+*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
+*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
+*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+ Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+![Image 110](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
+
+ Join our WhatsApp channel to stay updated 
+
+![Image 112](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
+
+![Image 114](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
+
+[![Image 116](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
+
+[![Image 118](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
+
+![Image 120](blob:http://localhost/4b57380dc36730755509a8608e721b35)
+
+[![Image 122](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
+
+#### Interakt
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+*   [About Us](https://www.interakt.shop/about-us/)
+*   [Contact Us](https://www.interakt.shop/contact-us/)
+*   [Partner with Us](https://www.interakt.shop/partner-program/)
+*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
+*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
+
+#### Resources
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+*   [Case Studies](https://www.interakt.shop/case-study/)
+*   [Resource Center](https://www.interakt.shop/resource-center/)
+*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
+*   [Blogs](https://www.interakt.shop/blog/)
+*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
+*   [FAQ’s](https://www.interakt.shop/faqs/)
+
+India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
+
+ Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
+
+[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+
+=== https://www.interakt.shop/wp-content/uploads/2023/04/Group-3794.png ===
+Title: Group-3794.png
+
+URL Source: https://www.interakt.shop/wp-content/uploads/2023/04/Group-3794.png
+
+Published Time: Sun, 07 Jan 2024 15:14:10 GMT
+
+Markdown Content:
+The image is of the shape of a half-circle with edges and sides defined by a heavy dark blue, thin line
 
 === https://www.interakt.shop/privacy-policy ===
-Title: Privacy Policy of Interakt
+Title: Privacy Policy
 
 URL Source: https://www.interakt.shop/privacy-policy
 
 Final URL: https://www.interakt.shop/privacy-policy/
+
+Published Time: 2022-06-16T13:35:46+05:30
 
 Markdown Content:
 ## Thank you for being a part of Interakt - a product by Jio Haptik Technologies Limited. Your privacy is important to us.
@@ -855,7 +2022,7 @@ We seek this personal information either to (a) validate and process your reques
 
 ## Sharing
 
-We may disclose your personal information to our affiliates when necessary (a) to provide the services on our behalf or on your behalf in relation to the Solution; or (b) to display advertising and promotional services; or (c) to provide search results and links (including paid listings and links); or (d) to provide efficient customer service. Please note that our entities and affiliates may market to you as a result of such sharing. If you wish to opt-out of any such sharing, do email us on hello@interakt.ai. We may disclose your personal information to any third parties. This disclosure may be required for us to provide you and such third parties to provide services under the Solution or for enhancing your experience, or to comply with our legal obligations. We may also share your personal information with external organizations or individuals if we believe that such access, usage, preservation or disclosure of the personal information is reasonably necessary to:
+We may disclose your personal information to our affiliates when necessary (a) to provide the services on our behalf or on your behalf in relation to the Solution; or (b) to display advertising and promotional services; or (c) to provide search results and links (including paid listings and links); or (d) to provide efficient customer service. Please note that our entities and affiliates may market to you as a result of such sharing. If you wish to opt-out of any such sharing, do email us on [[email protected]](https://www.interakt.shop/cdn-cgi/l/email-protection). We may disclose your personal information to any third parties. This disclosure may be required for us to provide you and such third parties to provide services under the Solution or for enhancing your experience, or to comply with our legal obligations. We may also share your personal information with external organizations or individuals if we believe that such access, usage, preservation or disclosure of the personal information is reasonably necessary to:
 
 (a) meet any applicable law, regulation, legal process or enforceable governmental request;
 
@@ -915,7 +2082,7 @@ We strive hard to keep our records updated and accurate with your latest informa
 
 ## HOW TO REQUEST DELETION OF YOUR DATA
 
-You may request the deletion of your personal information by emailing us at [privacy@interakt.shop](mailto:privacy@interakt.shop) with the subject line “Data Deletion Request.”
+You may request the deletion of your personal information by emailing us at [[email protected]](https://www.interakt.shop/cdn-cgi/l/email-protection#69191b001f080a102900071d0c1b08021d471a010619) with the subject line “Data Deletion Request.”
 
 Please include the following information so that we can identify and verify your account:
 
@@ -936,745 +2103,16 @@ Notwithstanding anything contrary mentioned in this Privacy Policy, we shall not
 
 ## QUERIES AND COMPLAINTS:
 
-We are committed to protect your personal information collected and processed by us and look forward to your continued support for the same. In case of any feedback or concern regarding protection of your personal information, or any privacy-related feedback or concerns you may contact the Data Protection officer Ranvijay Jamwal at Infosec@haptik.ai or at hello[at]interakt.ai for any other clarification.
-
-=== https://www.interakt.shop/contact-us ===
-Title: Contact us for WhatsApp Business API with Interakt
-
-URL Source: https://www.interakt.shop/contact-us
-
-Final URL: https://www.interakt.shop/contact-us/
-
-Markdown Content:
-![Image 1: ...](blob:http://localhost/8ac3b6157802c8b292fdee99ca0eba0a)
-
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 2](https://www.interakt.shop/wp-content/uploads/2025/04/New-Tag-3.png)Introducing Shopify Voice AI Agent.](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[Learn More](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 3: New](blob:http://localhost/ac599c6c963c74bed2804c845f554ed0) Introducing **Shopify Voice AI Agent**Learn More →](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[![Image 4](https://www.interakt.shop/wp-content/uploads/2024/05/Logo.svg)](https://www.interakt.shop/)
-
-*    Products  Close Products Open Products 
-
-    *   [SOLO ![Image 5](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
-
-    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
-
-    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
-
-    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
-
-    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
-
-    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
-
-[![Image 6](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-*    Solutions  Close Solutions Open Solutions By Channels ![Image 7](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 8](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 9](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 10](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 11](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 12](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 13](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 14](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 15](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 16](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 18](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 20](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 22](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 23](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 24](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
-*   [Integrations](https://www.interakt.shop/integrations/) 
-*   [Pricing](https://www.interakt.shop/pricing/) 
-*   [Partnerships](https://www.interakt.shop/partner-program/) 
-*    Resources  Close Resources Open Resources 
-
-    *   [Blogs](https://www.interakt.shop/blog/)
-
-    *   [Case Studies](https://www.interakt.shop/case-study/)
-
-    *   [Resource Center](https://www.interakt.shop/resource-center/)
-
-    *   [FAQs](https://www.interakt.shop/faqs/)
-
-[![Image 25](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Login](https://app.interakt.ai/login?_gl=1*zop15q*_gcl_au*MTg5NzU2MDcyMi4xNzAyODc1NTA3&_ga=2.184796513.97017958.1704554353-699056367.1663883724)
-
-[Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
-
-[![Image 26](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
-
-*    Products  Close Products Open Products 
-
-    *   [SOLO ![Image 27](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
-
-    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
-
-    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
-
-    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
-
-    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
-
-    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
-
-*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 28](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) ![Image 29](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  [Instagram Automation](https://www.interakt.shop/instagram-automation/) ![Image 30](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) ![Image 31](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)   By Industry  [![Image 32](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 33](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 34](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 35](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 36](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 37](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 38](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 39](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 40](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 41](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 42](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 43](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 44](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/)          
-*   [Integrations](https://www.interakt.shop/integrations/) 
-*   [Pricing](https://www.interakt.shop/pricing/) 
-*   [Partnerships](https://www.interakt.shop/partner-program/) 
-*    Resources  Close Resources Open Resources 
-
-    *   [Blogs](https://www.interakt.shop/blog/)
-
-    *   [Case Studies](https://www.interakt.shop/case-study/)
-
-    *   [Resource Center](https://www.interakt.shop/resource-center/)
-
-    *   [FAQs](https://www.interakt.shop/faqs/)
-
-*   [Demo](https://www.interakt.shop/whatsapp-business-api-live-demo) 
-*   [Login](https://app.interakt.ai/login?_gl=1*1g8ggv2*_gcl_au*ODk0MDY0MTk5LjE3MzY3NDYxNTYuMTQ5NzkwNDQzLjE3NDEwODUwNDEuMTc0MTA4NTA2NQ..*_ga*MTg2NTkwODYyNC4xNzM2NzQ2MTU2*_ga_4FBL7Q80RL*MTc0NDA0MTE2My4xODUuMS4xNzQ0MDQ3NTEwLjYwLjAuMA..&_ga=2.8954544.406833857.1743394959-1865908624.1736746156) 
-*   [Start Free Trial](https://www.interakt.shop/marketing-automation/signup/) 
-
-# Get in Touch!
-
-**Facing an issue**
-
-**or need help with something?**
-
- Raise Ticket
-
-**Want to learn how to grow your business on WhatsApp?**  
-  
-**Email our Sales Team [sales-enquiries@interakt.ai](mailto:sales-enquiries@interakt.ai)**
-
-# Our Offices
-
-**India**  
-  
- Jio Haptik Technologies Limited 8th Floor, Cello Triumph, Goregaon East, Mumbai 400063 
-
-## Get Started with Interakt Today
-
-*   Engage & Re-engage Prospects
-*   Drive Sales
-*   Deliver higher CSAT
-*   Support at Scale
-
-[Try Interakt for Free](https://www.interakt.shop/whatsapp-business-api-live-demo)
-
-![Image 45](https://www.interakt.shop/wp-content/uploads/2023/04/Group-3794.png)
-
-![Image 46](https://www.interakt.shop/wp-content/uploads/2023/04/G2-Badges-2.png)
-
-![Image 47](https://www.interakt.shop/wp-content/uploads/2023/04/Group.png)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-#### Why Interakt
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-[![Image 48](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 49](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 50](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 51](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
-Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
-
-![Image 52](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
- Join our WhatsApp channel to stay updated 
-
-![Image 53](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
-
-![Image 54](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-[![Image 55](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 56](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 57](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 58](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-#### Why Interakt
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
- Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
-
-![Image 59](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
- Join our WhatsApp channel to stay updated 
-
-![Image 60](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
-
-![Image 61](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-[![Image 62](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 63](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 64](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 65](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
- Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
-
-=== https://www.interakt.shop/whatsapp-business-api-live-demo ===
-Title: Whatsapp Business API Live Demo
-
-URL Source: https://www.interakt.shop/whatsapp-business-api-live-demo
-
-Final URL: https://www.interakt.shop/whatsapp-business-api-live-demo/
-
-Markdown Content:
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 1](https://www.interakt.shop/wp-content/uploads/2025/04/New-Tag-3.png)Introducing Shopify Voice AI Agent.](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[Learn More](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 2: New](blob:http://localhost/ac599c6c963c74bed2804c845f554ed0) Introducing **Shopify Voice AI Agent**Learn More →](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[![Image 3](https://www.interakt.shop/wp-content/uploads/2024/05/Logo.svg)](https://www.interakt.shop/)
-
-*    Products  Close Products Open Products 
-
-    *   [SOLO ![Image 4](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
-
-    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
-
-    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
-
-    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
-
-    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
-
-    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
-
-[![Image 5](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-*    Solutions  Close Solutions Open Solutions By Channels ![Image 6](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 7](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 8](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 9](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 10](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 11](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 12](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 13](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 14](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 15](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 16](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 18](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 20](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 22](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 23](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
-*   [Integrations](https://www.interakt.shop/integrations/) 
-*   [Pricing](https://www.interakt.shop/pricing/) 
-*   [Partnerships](https://www.interakt.shop/partner-program/) 
-*    Resources  Close Resources Open Resources 
-
-    *   [Blogs](https://www.interakt.shop/blog/)
-
-    *   [Case Studies](https://www.interakt.shop/case-study/)
-
-    *   [Resource Center](https://www.interakt.shop/resource-center/)
-
-    *   [FAQs](https://www.interakt.shop/faqs/)
-
-[![Image 24](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Login](https://app.interakt.ai/login?_gl=1*zop15q*_gcl_au*MTg5NzU2MDcyMi4xNzAyODc1NTA3&_ga=2.184796513.97017958.1704554353-699056367.1663883724)
-
-[Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
-
-![Image 25: en](https://www.interakt.shop/wp-content/plugins/gtranslate/flags/svg/en.svg)en
-
-[![Image 26: en](https://www.interakt.shop/whatsapp-business-api-live-demo/) English](https://www.interakt.shop/whatsapp-business-api-live-demo/)[![Image 27: id](https://www.interakt.shop/whatsapp-business-api-live-demo/) Indonesian](https://www.interakt.shop/id/whatsapp-business-api-live-demo/)[![Image 28: ar](https://www.interakt.shop/whatsapp-business-api-live-demo/) Arabic](https://www.interakt.shop/ar/whatsapp-business-api-live-demo/)[![Image 29: pt](https://www.interakt.shop/whatsapp-business-api-live-demo/) Portuguese](https://www.interakt.shop/pt/whatsapp-business-api-live-demo/)[![Image 30: hi](https://www.interakt.shop/whatsapp-business-api-live-demo/) Hindi](https://www.interakt.shop/hi/whatsapp-business-api-live-demo/)[![Image 31: es](https://www.interakt.shop/whatsapp-business-api-live-demo/) Spanish](https://www.interakt.shop/es/whatsapp-business-api-live-demo/)
-
-[![Image 32](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
-
-![Image 33: en](https://www.interakt.shop/wp-content/plugins/gtranslate/flags/svg/en.svg)en
-
-[![Image 34: en](https://www.interakt.shop/whatsapp-business-api-live-demo/) English](https://www.interakt.shop/whatsapp-business-api-live-demo/)[![Image 35: id](https://www.interakt.shop/whatsapp-business-api-live-demo/) Indonesian](https://www.interakt.shop/id/whatsapp-business-api-live-demo/)[![Image 36: ar](https://www.interakt.shop/whatsapp-business-api-live-demo/) Arabic](https://www.interakt.shop/ar/whatsapp-business-api-live-demo/)[![Image 37: pt](https://www.interakt.shop/whatsapp-business-api-live-demo/) Portuguese](https://www.interakt.shop/pt/whatsapp-business-api-live-demo/)[![Image 38: hi](https://www.interakt.shop/whatsapp-business-api-live-demo/) Hindi](https://www.interakt.shop/hi/whatsapp-business-api-live-demo/)[![Image 39: es](https://www.interakt.shop/whatsapp-business-api-live-demo/) Spanish](https://www.interakt.shop/es/whatsapp-business-api-live-demo/)
-
-*    Products  Close Products Open Products 
-
-    *   [SOLO ![Image 40](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
-
-    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
-
-    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
-
-    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
-
-    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
-
-    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
-
-*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 41](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) ![Image 42](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  [Instagram Automation](https://www.interakt.shop/instagram-automation/) ![Image 43](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) ![Image 44](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)   By Industry  [![Image 45](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 46](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 47](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 48](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 49](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 50](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 51](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 52](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 53](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 54](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 55](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 56](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 57](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/)          
-*   [Integrations](https://www.interakt.shop/integrations/) 
-*   [Pricing](https://www.interakt.shop/pricing/) 
-*   [Partnerships](https://www.interakt.shop/partner-program/) 
-*    Resources  Close Resources Open Resources 
-
-    *   [Blogs](https://www.interakt.shop/blog/)
-
-    *   [Case Studies](https://www.interakt.shop/case-study/)
-
-    *   [Resource Center](https://www.interakt.shop/resource-center/)
-
-    *   [FAQs](https://www.interakt.shop/faqs/)
-
-*   [Demo](https://www.interakt.shop/whatsapp-business-api-live-demo) 
-*   [Login](https://app.interakt.ai/login?_gl=1*1g8ggv2*_gcl_au*ODk0MDY0MTk5LjE3MzY3NDYxNTYuMTQ5NzkwNDQzLjE3NDEwODUwNDEuMTc0MTA4NTA2NQ..*_ga*MTg2NTkwODYyNC4xNzM2NzQ2MTU2*_ga_4FBL7Q80RL*MTc0NDA0MTE2My4xODUuMS4xNzQ0MDQ3NTEwLjYwLjAuMA..&_ga=2.8954544.406833857.1743394959-1865908624.1736746156) 
-*   [Start Free Trial](https://www.interakt.shop/marketing-automation/signup/) 
-
-# Join Expert-Led Demos for WhatsApp
-
-![Image 58](https://www.interakt.shop/wp-content/uploads/2024/09/Isolation_Mode.png)
-
-# Instagram & Sales CRM!
-
-# Join Expert-Led Demos
-
-![Image 59](blob:http://localhost/e15f0ebc8f4096e86333eb4e82bc116d)
-
-# for WhatsApp, Instagram & Sales CRM!
-
-Explore automation solutions with live demos.  
- Get personalized answers and tips for your business.
-
-Explore automation solutions with live demos. Get personalized answers and tips for your business.
-
-![Image 60](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
-
-![Image 61](https://www.interakt.shop/wp-content/uploads/2025/01/conteudo.jpg)
-
-![Image 62](https://www.interakt.shop/wp-content/uploads/2025/01/Tag.png)
-
- See Interakt in action with a personalized walkthrough! 
-
-Discover how Interakt can seamlessly help you automate sales, nurture leads & close deals – all on WhatsApp.
-
-[WhatsApp Business API Demo](https://us06web.zoom.us/webinar/register/WN_S3ezRE2BT-mSgFRUlsKbEQ#/registration)
-
-[WhatsApp AI Agents Live Demo](https://us06web.zoom.us/webinar/register/1017628487188/WN_R0ZUqs5dTQuFo8vUPCt_Qw#/registration)
-
-[Sales CRM LIVE Demo](https://us06web.zoom.us/webinar/register/WN___0_Mq7SRJC-LkvpeUf8LA#/registration)
-
-# Already using Interakt?
-
-![Image 63](https://www.interakt.shop/wp-content/uploads/2024/09/Isolation_Mode.png)
-
-## Explore Our Weekly Live Training Sessions
-
-![Image 64](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
-
-![Image 65](https://www.interakt.shop/wp-content/uploads/2025/01/WhatsApp-Analytics.jpg)
-
-![Image 66](https://www.interakt.shop/wp-content/uploads/2025/01/Frame-37121.png)
-
-## Shopify Training
-
- Learn to manage your Shopify catalog, run campaigns, and set up COD to prepaid conversions with ease. 
-
-[Book a Slot](https://us06web.zoom.us/webinar/register/1617563656661/WN_9OO7JvM2RTOoFAMV2l1_sA)
-
-![Image 67](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
-
-![Image 68](https://www.interakt.shop/wp-content/uploads/2026/08/Thumbnail.png)
-
-![Image 69](https://www.interakt.shop/wp-content/uploads/2025/01/Frame-37121-1.png)
-
-## SOLO Workshop
-
- Join us every Wednesday for a practical session on SOLO, Interakt’s AI team built to help businesses manage marketing, sales, and customer conversations. 
-
-[Book a Slot](https://us06web.zoom.us/webinar/register/2017869562910/WN_H6Z031UORh-xKg5kISsRyg)
-
-![Image 70](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
-
-![Image 71](https://www.interakt.shop/wp-content/uploads/2025/01/WhatsApp-Automated-Retries.jpg)
-
-![Image 72](https://www.interakt.shop/wp-content/uploads/2025/01/Frame-37122.png)
-
-## Instagram Automation Training
-
- Discover how to engage your audience and streamline communication on Instagram using our tools. 
-
-[Book a Slot](https://us06web.zoom.us/webinar/register/6017563650679/WN_iM7fnMNHQtCG8jTW4msgEg)
-
-![Image 73](blob:http://localhost/c23e7754cb5d113607d5f18fdc439269)
-
-![Image 74](https://www.interakt.shop/wp-content/uploads/2026/05/integration-1.png)
-
-![Image 75](https://www.interakt.shop/wp-content/uploads/2025/02/Frame-37121-2.png)
-
-## Interakt Integrations
-
- Integrate Interakt with your business tech-stack and grow your business without juggling multiple tools and plartforms. 
-
-[Book a Slot](https://us06web.zoom.us/webinar/register/2317798833350/WN_JvYAAhAnSrGcu8s-1TcfRA)
-
-# Experience Interakt on WhatsApp
-
- Scan the code to experience an Interaktive demo from a customer’s point of view. 
-
-![Image 76](https://www.interakt.shop/wp-content/uploads/2025/01/Image-1024x698.png)
-
-[WhatsApp Demo](https://api.whatsapp.com/send?phone=14704287796&text=Hello,%20I%20want%20to%20grow%20my%20business%20using%20WhatsApp)
-
-## Go-To Videos & Product Tutorials
-
-# Learn how to leverage Interakt  and grow your business.
-
-![Image 77](blob:http://localhost/9a2f949160bc72599f52538e4b654312)
-
- How to signup on Interakt? 
-
-![Image 78](blob:http://localhost/87c6bda26293f8cc0d96b3cb6241e48f)
-
- How to connect your number to Interakt 
-
-![Image 79](blob:http://localhost/87c6bda26293f8cc0d96b3cb6241e48f)
-
- How to migrate your number from one BSP to another 
-
-![Image 80](blob:http://localhost/9a2f949160bc72599f52538e4b654312)
-
- WhatsApp Business API pricing 
-
-## Want to learn more?
-
- Explore all popular videos here 
-
-[Watch Video](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q/videos)
-
-## Get Started with Interakt Today
-
-*   Engage & Re-engage Prospects
-*   Drive Sales
-*   Deliver higher CSAT
-*   Support at Scale
-
-[Try Interakt for Free](https://www.interakt.shop/whatsapp-business-api-live-demo)
-
-![Image 81](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
-![Image 82](blob:http://localhost/41a76e58e964119348145f9c90dc9026)
-
-![Image 83](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-#### Why Interakt
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-[![Image 84](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 85](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 86](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 87](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
-Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
-
-![Image 88](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
- Join our WhatsApp channel to stay updated 
-
-![Image 89](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
-
-![Image 90](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-[![Image 91](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 92](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 93](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 94](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-#### Why Interakt
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
- Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
-
-![Image 95](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
- Join our WhatsApp channel to stay updated 
-
-![Image 96](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
-
-![Image 97](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-[![Image 98](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 99](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 100](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 101](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
- Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
+We are committed to protect your personal information collected and processed by us and look forward to your continued support for the same. In case of any feedback or concern regarding protection of your personal information, or any privacy-related feedback or concerns you may contact the Data Protection officer Ranvijay Jamwal at [[email protected]](https://www.interakt.shop/cdn-cgi/l/email-protection) or at hello[at]interakt.ai for any other clarification.
 
 === https://www.interakt.shop/terms-of-service ===
-Title: Terms & Conditions | Interakt
+Title: Terms & Conditions
 
 URL Source: https://www.interakt.shop/terms-of-service
 
 Final URL: https://www.interakt.shop/terms-of-service/
+
+Published Time: 2022-06-16T13:36:21+05:30
 
 Markdown Content:
 ## DEFINITIONS:
@@ -1933,7 +2371,7 @@ Third party products, software, services, applications, including but not limite
 
 You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. Interakt will never ask you to share your password, OTP, or other sensitive information through unofficial links or third-party channels.
 
-To access your account securely, please use only[https://app.interakt.ai/login](https://app.interakt.ai/login). If you receive any communication containing alternative links or requests for personal information, do not click or respond. Report any such suspicious activity to our support team at[support@interakt.ai](mailto:support@interakt.ai)immediately.
+To access your account securely, please use only[https://app.interakt.ai/login](https://app.interakt.ai/login). If you receive any communication containing alternative links or requests for personal information, do not click or respond. Report any such suspicious activity to our support team at[[email protected]](https://www.interakt.shop/cdn-cgi/l/email-protection#ef9c9a9f9f809d9baf86819b8a9d8e849bc18e86)immediately.
 
 ## DISCLAIMERS OF WARRANTIES
 
@@ -1981,7 +2419,7 @@ Except for the duty to make payments hereunder when due, and the indemnification
 
 All communications or notices permitted or required to be given or served to the Company under these Terms of Use shall be in writing, shall be addressed to the Company as per the details set out below. These details may be updated from time to time by the Company and shall also be made available on the Solution.
 
-Email ID:[hello@interakt.ai](mailto:hello@interakt.ai)
+Email ID:[[email protected]](https://www.interakt.shop/cdn-cgi/l/email-protection#462e232a2a29062f28322334272d3268272f)
 
 ## SURVIVAL AND SEVERABILITY
 
@@ -2005,15 +2443,11 @@ Final URL: https://www.interakt.shop/case-study/
 Markdown Content:
 ![Image 1: ...](blob:http://localhost/8ac3b6157802c8b292fdee99ca0eba0a)
 
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 2](https://www.interakt.shop/wp-content/uploads/2025/04/New-Tag-3.png)Introducing Shopify Voice AI Agent.](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[Learn More](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)[![Image 3: New](blob:http://localhost/ac599c6c963c74bed2804c845f554ed0) Introducing **Shopify Voice AI Agent**Learn More →](https://www.interakt.shop/integrations/integrating-whatsapp-business-api-with-shopify/)
-
-[![Image 4](https://www.interakt.shop/wp-content/uploads/2024/05/Logo.svg)](https://www.interakt.shop/)
+[![Image 2](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
 
 *    Products  Close Products Open Products 
 
-    *   [SOLO ![Image 5](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
+    *   [SOLO ![Image 4](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
 
     *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
 
@@ -2027,320 +2461,7 @@ Markdown Content:
 
 [![Image 6](blob:http://localhost/a5baabb8c986fb7518a68ce3a50161ae)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
 
-*    Solutions  Close Solutions Open Solutions By Channels ![Image 7](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 8](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 9](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 10](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 11](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 12](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 13](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 14](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 15](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 16](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 18](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 20](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 22](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 23](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/) ![Image 24](blob:http://localhost/fcc2d4d79fdfef8d8a84c66560893a7b)          
-*   [Integrations](https://www.interakt.shop/integrations/) 
-*   [Pricing](https://www.interakt.shop/pricing/) 
-*   [Partnerships](https://www.interakt.shop/partner-program/) 
-*    Resources  Close Resources Open Resources 
-
-    *   [Blogs](https://www.interakt.shop/blog/)
-
-    *   [Case Studies](https://www.interakt.shop/case-study/)
-
-    *   [Resource Center](https://www.interakt.shop/resource-center/)
-
-    *   [FAQs](https://www.interakt.shop/faqs/)
-
-[![Image 25](blob:http://localhost/fa7dc6d4f3b15645b784be329867990a)](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-
-[Login](https://app.interakt.ai/login?_gl=1*zop15q*_gcl_au*MTg5NzU2MDcyMi4xNzAyODc1NTA3&_ga=2.184796513.97017958.1704554353-699056367.1663883724)
-
-[Start Free Trial](https://www.interakt.shop/marketing-automation/signup/)
-
-[![Image 26](blob:http://localhost/031a860cae98bac756933037c0796a5a)](https://www.interakt.shop/)
-
-*    Products  Close Products Open Products 
-
-    *   [SOLO ![Image 27](blob:http://localhost/61b0a7b0e686bf43f87f8e16e4822a16) Your AI Business Team](https://www.interakt.shop/solo/)
-
-    *   [AI Agents Conversational AI for WhatsApp](https://www.interakt.shop/whatsapp-ai-agents/)
-
-    *   [Marketing Hub Your Ultimate Campaign Suite](https://www.interakt.shop/marketing-automation/)
-
-    *   [Support Hub All-in-One Customer Platform](https://www.interakt.shop/customer-support-automation/)
-
-    *   [Sales CRM Boost Sales with WhatsApp CRM](https://www.interakt.shop/sales-crm/)
-
-    *   [MyCallGenie Your AI Call Receptionist](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)
-
-*    Solutions  Close Solutions Open Solutions  By Channels  ![Image 28](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) ![Image 29](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  [Instagram Automation](https://www.interakt.shop/instagram-automation/) ![Image 30](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) ![Image 31](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)   By Industry  [![Image 32](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 33](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 34](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 35](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 36](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 37](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 38](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-business-for-edutech/)[![Image 39](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Automotive Industry](https://www.interakt.shop/whatsapp-business-for-automotive-industry/)[![Image 40](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Home Decor & Furnishing](https://www.interakt.shop/whatsapp-business-for-home-decor-and-furnishings/)[![Image 41](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Marketing Agency](https://www.interakt.shop/whatsapp-business-for-marketing-agency/)[![Image 42](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Real Estate](https://www.interakt.shop/whatsapp-business-for-real-estate/)[![Image 43](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Freelancer & Consultant Sales](https://www.interakt.shop/whatsapp-business-for-freelancer-and-consultant-sales/)[![Image 44](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Banking & Finance](https://www.interakt.shop/whatsapp-business-for-banking-and-finance/)          
-*   [Integrations](https://www.interakt.shop/integrations/) 
-*   [Pricing](https://www.interakt.shop/pricing/) 
-*   [Partnerships](https://www.interakt.shop/partner-program/) 
-*    Resources  Close Resources Open Resources 
-
-    *   [Blogs](https://www.interakt.shop/blog/)
-
-    *   [Case Studies](https://www.interakt.shop/case-study/)
-
-    *   [Resource Center](https://www.interakt.shop/resource-center/)
-
-    *   [FAQs](https://www.interakt.shop/faqs/)
-
-*   [Demo](https://www.interakt.shop/whatsapp-business-api-live-demo) 
-*   [Login](https://app.interakt.ai/login?_gl=1*1g8ggv2*_gcl_au*ODk0MDY0MTk5LjE3MzY3NDYxNTYuMTQ5NzkwNDQzLjE3NDEwODUwNDEuMTc0MTA4NTA2NQ..*_ga*MTg2NTkwODYyNC4xNzM2NzQ2MTU2*_ga_4FBL7Q80RL*MTc0NDA0MTE2My4xODUuMS4xNzQ0MDQ3NTEwLjYwLjAuMA..&_ga=2.8954544.406833857.1743394959-1865908624.1736746156) 
-*   [Start Free Trial](https://www.interakt.shop/marketing-automation/signup/) 
-
-# Know Businesses That Are Winning With Interakt
-
-Search
-
-#### Popular Keywords
-
-#### Categories
-
-No Record Found
-
-[View All Results](https://www.interakt.shop/case-study/#)
-
-Food Tech Banking & Finance Travel & Tourism e-Commerce Healthtech D2C Fashion & Apparel FMCG EdTech Home Decor All 
-
-[](https://www.interakt.shop/case-study/supervek/)
-
-[![Image 45](https://www.interakt.shop/wp-content/uploads/2026/07/Case-Study-Thumbnail-Supervek.jpg)](https://www.interakt.shop/case-study/supervek/)
-
-## [Supervek](https://www.interakt.shop/case-study/supervek/)
-
- Supervek is an alternative lifestyle and everyday carry brand that designs highly functional gear.... 
-
-[](https://www.interakt.shop/case-study/drink-delulu/)
-
-[![Image 46](https://www.interakt.shop/wp-content/uploads/2026/07/Case-Study-Thumbnail-Delulu.jpg)](https://www.interakt.shop/case-study/drink-delulu/)
-
-## [Drink Delulu](https://www.interakt.shop/case-study/drink-delulu/)
-
- Interakt has helped us turn customer conversations into repeat sales. From instant support to.... 
-
-[](https://www.interakt.shop/case-study/holovision/)
-
-[![Image 47](https://www.interakt.shop/wp-content/uploads/2026/07/Case-Study-Thumbnail-Hira.jpg)](https://www.interakt.shop/case-study/holovision/)
-
-## [Holovision](https://www.interakt.shop/case-study/holovision/)
-
- Hira Holovision is one of India’s leading manufacturers and exporters of holographic security solutions..... 
-
-[](https://www.interakt.shop/case-study/linger/)
-
-[![Image 48](https://www.interakt.shop/wp-content/uploads/2026/06/Case-Study-Thumbnail-Linger.jpg)](https://www.interakt.shop/case-study/linger/)
-
-## [Linger](https://www.interakt.shop/case-study/linger/)
-
- Linger Homestays is a collection of carefully curated homestays and farm stays designed for.... 
-
-[](https://www.interakt.shop/case-study/sandhu/)
-
-[![Image 49](https://www.interakt.shop/wp-content/uploads/2026/05/Case-Study-Thumbnail-Sandhu.jpg)](https://www.interakt.shop/case-study/sandhu/)
-
-## [Sandhu](https://www.interakt.shop/case-study/sandhu/)
-
- Interakt helped us simplify customer communication while improving engagement and reducing manual effort.... 
-
-[](https://www.interakt.shop/case-study/modern-gifts/)
-
-[![Image 50](https://www.interakt.shop/wp-content/uploads/2026/03/Gemini_Generated_Image_cjtk86cjtk86cjtk.png)](https://www.interakt.shop/case-study/modern-gifts/)
-
-## [Modern Gifts](https://www.interakt.shop/case-study/modern-gifts/)
-
- Modern Gifts is a D2C brand focused on curated, meaningful gifting solutions for various.... 
-
-[](https://www.interakt.shop/case-study/metamind/)
-
-[![Image 51](https://www.interakt.shop/wp-content/uploads/2026/03/Case-Study-Thumbnail-Metamind.jpg)](https://www.interakt.shop/case-study/metamind/)
-
-## [Metamind](https://www.interakt.shop/case-study/metamind/)
-
- How Metamind Simplifies Mental Health Consultations and Patient Communication on WhatsApp.... 
-
-[](https://www.interakt.shop/case-study/sprinlock/)
-
-[![Image 52](https://www.interakt.shop/wp-content/uploads/2026/03/Case-Study-Thumbnail-Sprinlock.jpg)](https://www.interakt.shop/case-study/sprinlock/)
-
-## [Sprinlock](https://www.interakt.shop/case-study/sprinlock/)
-
- Sprinlocks, founded in late 2023, offers stand-up zipper pouches and flexible packaging with a.... 
-
-[](https://www.interakt.shop/case-study/memeraki/)
-
-[![Image 53](blob:http://localhost/43a293af5fb9f0db0efbc6ccebcfae68)](https://www.interakt.shop/case-study/memeraki/)
-
-## [MeMeraki](https://www.interakt.shop/case-study/memeraki/)
-
- MeMeraki is a culture-tech platform dedicated to bringing traditional Indian art to a global.... 
-
-## Get Started with Interakt Today
-
-*   Engage & Re-engage Prospects
-*   Drive Sales
-*   Deliver higher CSAT
-*   Support at Scale
-
-[Try Interakt for Free](https://www.interakt.shop/whatsapp-business-api-live-demo)
-
-![Image 54](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
-![Image 55](blob:http://localhost/41a76e58e964119348145f9c90dc9026)
-
-![Image 56](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-#### Why Interakt
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-[![Image 57](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 58](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 59](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 60](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
-Copyright© Jio Haptik Technologies Limited 2025. All rights reserved.
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
-
-![Image 61](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
- Join our WhatsApp channel to stay updated 
-
-![Image 62](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
-
-![Image 63](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-[![Image 64](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 65](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 66](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 67](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact Us](https://www.interakt.shop/contact-us/)
-*   [Partner with Us](https://www.interakt.shop/partner-program/)
-*   [Privacy Policy](https://www.interakt.shop/privacy-policy/)
-*   [Terms & Conditions](https://www.interakt.shop/terms-of-service/)
-
-#### Resources
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-*   [Case Studies](https://www.interakt.shop/case-study/)
-*   [Resource Center](https://www.interakt.shop/resource-center/)
-*   [Notifications Library](https://www.interakt.shop/whatsapp-notifications-library/)
-*   [Blogs](https://www.interakt.shop/blog/)
-*   [Interakt Academy](https://www.interakt.shop/interakt-academy/)
-*   [FAQ’s](https://www.interakt.shop/faqs/)
-
-#### Why Interakt
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-*   [Interakt vs. Aisensy](https://www.interakt.shop/blog/top-5-aisensy-alternatives)
-*   [Interakt vs. Bitespeed](https://www.interakt.shop/blog/top-5-bitespeed-alternatives)
-*   [Interakt vs. Delightchat](https://www.interakt.shop/blog/top-5-delightchat-whatsapp-business-solution-alternatives)
-*   [Interakt vs. Limechat](https://www.interakt.shop/blog/top-5-limechat-alternatives)
-*   [Interakt vs. Businessonbot](https://www.interakt.shop/blog/top-5-businessonbot-alternatives)
-*   [Interakt vs. Wati](https://www.interakt.shop/blog/top-wati-alternative/)
-*   [Interakt vs Qontak](https://www.interakt.shop/qontak-alternative/)
-
-India | Singapore | [Indonesia](https://www.interakt.shop/whatsapp-business-api-pricing-indonesia) | [Brazil](https://www.interakt.shop/whatsapp-business-api-brazil) | [UAE](https://www.interakt.shop/whatsapp-business-api-uae) | Philippines | Africa
-
- Copyright© Jio Haptik Technologies Limited 2025. All rights reserved. 
-
-[Whatsapp](https://whatsapp.com/channel/0029VadO2VwF1YlPFQIzJC2D)[](https://www.youtube.com/channel/UCpS611FX8bGJ_ytTuUQZ65Q)[](https://www.linkedin.com/company/heyinterakt/)[](https://www.instagram.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://twitter.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)[](https://www.facebook.com/heyinterakt/?utm_source=website&utm_medium=Footer_website&utm_campaign=Footer_website)
-
-![Image 68](blob:http://localhost/e604890572eb269f1bc0e746c7c890d5)
-
- Join our WhatsApp channel to stay updated 
-
-![Image 69](blob:http://localhost/e59be866251e60ae2ca5b6505baa424a)
-
-![Image 70](blob:http://localhost/3e391abc3e97ac2f2a8f1c5012eb55af)
-
-[![Image 71](blob:http://localhost/798e8b0681325966238bfb9dcdce2496)](https://apps.apple.com/us/app/interakt/id1573532290)
-
-[![Image 72](blob:http://localhost/4b57380dc36730755509a8608e721b35)](https://play.google.com/store/apps/details?id=com.haptik.interakt&pli=1)
-
-![Image 73](blob:http://localhost/4b57380dc36730755509a8608e721b35)
-
-[![Image 74](blob:http://localhost/835c23926efe8c3b06072c739ad702e2)](https://apps.shopify.com/interakt-marketing)
-
-#### Interakt
-
-*   [Get a Live Demo](https://www.interakt.shop/whatsapp-business-api-live-demo/)
-*   [About Us](https://www.interakt.shop/about-us/)
-*   [Contact 
+*    Solutions  Close Solutions Open Solutions By Channels ![Image 8](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) WhatsApp  ![Image 10](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Instagram  ![Image 12](blob:http://localhost/e0eddde41819fa08a3b546684c54f8e9) RCS  ![Image 13](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Voice New   [WhatsApp Voice Calling New](https://www.interakt.shop/whatsapp-voice-calling/)[No Code Chatbot Builder](https://www.interakt.shop/no-code-chatbot-builder/)[WhatsApp Business API](https://www.interakt.shop/whatsapp-business-api/)[WhatsApp Forms](https://www.interakt.shop/whatsapp-form/)[Click to WhatsApp Ads](https://www.interakt.shop/click-to-whatsapp-ads/)[WhatsApp Marketing](https://www.interakt.shop/whatsapp-marketing/)[WhatsApp Automation](https://www.interakt.shop/whatsapp-automation/)[WhatsApp CRM](https://www.interakt.shop/sales-crm/)[WhatsApp Commerce](https://www.interakt.shop/whatsapp-commerce/)[WhatsApp Chat Widget](https://www.interakt.shop/whatsapp-chat-widget/)[WhatsApp Notification Library](https://www.interakt.shop/whatsapp-notifications-library/) [Instagram Automation](https://www.interakt.shop/instagram-automation/) [RCS Campaigns](https://www.interakt.shop/whatsapp-rcs-fallback/)[Rich Messaging](https://www.interakt.shop/richbusinessmessaging-rcs/) [MyCallGenie](https://www.interakt.shop/mycallgenie-ai-call-receptionist/)  By Industry [![Image 15](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) B2B Sales](https://www.interakt.shop/whatsapp-business-for-b2b-sales/)[![Image 17](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Travel and Tourism](https://www.interakt.shop/whatsapp-business-for-travel-and-tourism/)[![Image 19](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Restaurants & Food Business](https://www.interakt.shop/whatsapp-business-for-restaurants-food-businesses/)[![Image 21](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Spas and Salons](https://www.interakt.shop/whatsapp-business-for-spas-and-salons/)[![Image 23](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Health & Wellness Brands](https://www.interakt.shop/whatsapp-business-for-health-wellness-brands/)[![Image 25](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Beauty & Cosmetics Brands](https://www.interakt.shop/whatsapp-business-for-beauty-cosmetics-brands/)[![Image 27](blob:http://localhost/e939f7f58a5c58f8c69cfacc5fe73637) Edutech](https://www.interakt.shop/whatsapp-
 
 [Content truncated]
 <!-- /ANCHOR:source_documentation -->
